@@ -1,0 +1,4 @@
+physx/
+_dl/
+out/
+lib/*.lib
